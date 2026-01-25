@@ -1,1 +1,2 @@
-# Employee-REST-API-Testing
+# Employee-REST-API-Testing with newman report
+# Prerequisite
