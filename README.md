@@ -6,8 +6,8 @@ This is Employee REST-API automation project.Here we added Create,update,get inf
 # How to run this project
 • Clone the Project
 • HIt the command
-npm i newman
-npx newman run [Collection key]
-##API Documentation
-##newman report
-<img width="361" height="482" alt="image" src="https://github.com/user-attachments/assets/276f1cba-da4f-40b3-b5b1-9310ebec5819" />
+ npm i newman
+ npx newman run [Collection key]
+ ##API Documentation
+ ##newman report
+
