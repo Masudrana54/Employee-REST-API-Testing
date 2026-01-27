@@ -6,7 +6,7 @@
 # About this Project
 This is Employee REST-API automation project.Here we added Create,update,get info,delete employee and employee information with assertion. Here we have valided the test case and genarate newman report.There have total 12 of test case negative and positive both sitituation.
 # How to run this project
- - ```Clone the Project```[Employee API Project]
+ - ```Clone the Project```[Employee API Project](https://github.com/Masudrana54/Employee-REST-API-Testing)
  - ```HIt the command```
 ```
  npm i newman
